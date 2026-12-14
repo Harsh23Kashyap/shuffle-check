@@ -1,0 +1,9 @@
+{
+  "phase": "After first source run; checker only",
+  "failure": "AssertionError at head-order check: JSON list compared with itertools tuple, same integer values.",
+  "correction": "Convert independently enumerated tuple to list before equality. Results not changed.",
+  "first_result_hashes": {
+    "results/summary.json": "486392b9a60a9e11769de9dc401e95b5a5a2c1020b5d1ed944a979ebca8500af",
+    "results/cases.json": "e38f6f48697c83516d4c5eb9dbf6afac62730bb3d36bab6c0ae6db4f6f91ea4b"
+  }
+}

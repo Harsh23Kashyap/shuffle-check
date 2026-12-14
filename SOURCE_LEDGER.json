@@ -1,0 +1,20 @@
+{
+  "repository": "dangeng/visual_anagrams",
+  "commit": "1db2359cab0cb0324ac67026409c5fd8ff27c4c4",
+  "paper": "https://arxiv.org/abs/2311.17919v2",
+  "paper_reading": "All1390readable extracted lines, including appendices/references/captions. Raw extraction retained. Inline latexit metadata and excessive spaces removed only for readable copy.",
+  "read_code": "Complete selected class definitions, inversion utility, entire permutations.py, sourceREADME andMITlicense; not entire repository.",
+  "hashes": {
+    "sources/upstream/LICENSE": "d33c144ed53e567e321f6858e03a7c972bacf85727dd81fefc60aaa0d9779e9c",
+    "sources/upstream/readme.md": "b118f5f12c15235b078012462616e8f086b2329692c3b543656702e59fe6066e",
+    "sources/upstream/visual_anagrams/views/view_base.py": "bb2fb547767c4a741c044ff1cd8305555a8adba02273efdf64410b8ecb6dab9a",
+    "sources/upstream/visual_anagrams/views/view_permute.py": "cab455cb3c08233784181a05a5cc6b5cfdfb5c368ba726e3598a34e85853ca07",
+    "sources/upstream/visual_anagrams/views/view_flip.py": "fd27c0accbd8b73ad0c565819843bc20834f8f2daa6d042b2a6707991e681529",
+    "sources/upstream/visual_anagrams/views/view_scale.py": "61cd614c39094734f18a16eedfd49d108235a5d0782a27c7410c7d4dfa906f4d",
+    "sources/upstream/visual_anagrams/views/__init__.py": "8a0d43168a36be027240ecb182cc499a54f29fa4698dd68a5becc608cd23c841",
+    "sources/upstream/visual_anagrams/views/permutations.py": "167ab27885d01e3fe62612fdeafe73783c126b313bd29fd7da2097ae5b081251",
+    "sources/upstream/visual_anagrams/views/view_rotate.py": "27d55562361a013d10a017997ef14fba7083ca758be866f37fb046c2c93feb76",
+    "sources/upstream/visual_anagrams/views/view_skew.py": "523c96dbea633ae2c1e4a3e1ae99c48f51b5cfdabb09ca1b425bed769e559e2e",
+    "sources/upstream/visual_anagrams/views/view_negate.py": "bdb06c20dd893acc8ec732273aa617d298520f26aa76f8972f1df3591b815595"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "PROTOCOL.md": "cf7150b4f094ddd5aa24e1af51d0680a1f8e1f969774d43d867c2226abae2687",
+  "run.py": "35133a8ab692decbb3a7566b5eb45d16bf84c33a8ca06423c7c810cb5ab39c4d",
+  "check.py": "566495aeee7c9d29624a3542bdcededae84c05c236703a409fc12408bc0c3a54",
+  "SOURCE_LEDGER.json": "d7e0debfd6597868dd8fff3647823b2ad021677eee9c8c90312a75e8fabbdfff",
+  "requirements.lock.txt": "c92bd7866c553a7e998dd237505bde2bf76a1bfcf9e52f2d7a32ff410e54696f",
+  "results/summary.json": "486392b9a60a9e11769de9dc401e95b5a5a2c1020b5d1ed944a979ebca8500af",
+  "results/cases.json": "e38f6f48697c83516d4c5eb9dbf6afac62730bb3d36bab6c0ae6db4f6f91ea4b"
+}
