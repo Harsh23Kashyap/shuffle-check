@@ -1,5 +1,7 @@
 # Shuffle Check
 
+[Study website](https://harsh23kashyap.github.io/shuffle-check/)
+
 A custom-view preflight companion to **Visual Anagrams** (Geng, Park and Owens; CVPR 2024). Select a four-entry map inside a full 64² or 256² array, inspect pixel reuse and covariance, review boundary cases, and download the saved source outcome with a note.
 
 ## Research result
